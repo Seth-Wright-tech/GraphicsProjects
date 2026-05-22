@@ -1,0 +1,21 @@
+# build folders
+build/
+cmake-build*/
+Debug/
+Release/
+
+# compiled / binary files
+*.obj
+*.exe
+*.dll
+
+# archives
+*.zip
+
+# images/textures (optional depending on assignment)
+*.jpg
+*.png
+
+# IDE
+.vs/
+.vscode/
